@@ -1,0 +1,12 @@
+# private keys and trust store - never commit these
+keys/
+
+# received files
+downloads/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
